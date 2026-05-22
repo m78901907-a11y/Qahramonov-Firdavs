@@ -1,0 +1,687 @@
+@import url('https://fonts.googleapis.com/css2?family=Livvic:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    max-width: 1150px;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+body {
+    background-color: #014E56;
+    color: white;
+    font-family: "Livvic", sans-serif;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+}
+
+/* Header */
+.header {
+    padding-top: 73px;
+    padding-bottom: 73px;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header-logo-link {
+    margin-right: 80px;
+}
+
+.header-nav {
+    display: flex;
+    gap: 40px;
+}
+
+.header-nav-link {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-link {
+    border: 2px solid white;
+    border-radius: 24px;
+    padding: 10px 32px;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact-link-black {
+    border-color: #012F34;
+    color: #012F34;
+}
+
+.hero {
+    padding-top: 56px;
+    padding-bottom: 250px;
+}
+
+.hero-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.hero-title {
+    font-size: 100px;
+    line-height: 100px;
+    margin-right: 30px;
+}
+
+.hero-title-red {
+    color: #F67E7E;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 445px;
+}
+
+.main-hr {
+    width: 50px;
+    height: 4px;
+    border: none;
+}
+
+.hr-blue {
+    background-color: #79C8C7;
+    margin-bottom: 79px;
+}
+
+.hr-red {
+    background-color: #F67E7E;
+    margin-bottom: 54px;
+}
+
+.hero-text {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+}
+
+.build {
+    background-color: #012F34;
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+.build-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.build-title {
+    max-width: 445px;
+    font-size: 48px;
+    line-height: 48px;
+}
+
+.build-list {
+    max-width: 540px;
+    list-style: none;
+}
+
+.build-list-item {
+    display: flex;
+}
+
+.build-list-item:not(:last-child) {
+    margin-bottom: 32px;
+}
+
+.build-list-item-img {
+    margin-right: 23px;
+}
+
+.build-list-item-title {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: bold;
+    margin-bottom: 16px;
+    color: #F67E7E;
+}
+
+.build-list-item-text {
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 600;
+}
+
+.stories {
+    padding-top: 140px;
+    padding-bottom: 140px;
+    justify-content: center;
+}
+
+.stories-title {
+    max-width: 932px;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 48px;
+    line-height: 1;
+    text-align: center;
+    margin-bottom: 92px;
+}
+
+.stories-title-aqua {
+    color: #79C8C7;
+}
+
+.stories-list {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 30px;
+    list-style: none;
+}
+
+.story {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.story-icon {
+    position: absolute;
+    z-index: -1;
+    top: -36px;
+}
+
+.story-text {
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 600;
+    margin-bottom: 24px;
+}
+
+.story-author {
+    font-size: 18px;
+    line-height: 28px;
+    color: #79C8C7;
+    margin-bottom: 2px;
+}
+
+.story-author-job {
+    font-size: 13px;
+    line-height: 18px;
+    font-style: italic;
+    font-weight: 500;
+    margin-bottom: 32px;
+}
+
+.story-author-img {
+    border-radius: 50%;
+}
+
+.cta {
+    padding-top: 76px;
+    padding-bottom: 76px;
+    background-color: #F67E7E;
+}
+
+.cta-container {
+    max-width: 957px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.cta-title {
+    color: #012F34;
+    font-size: 48px;
+    line-height: 1;
+}
+
+.footer {
+    background-color: #002529;
+    padding-top: 48px;
+    padding-bottom: 48px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-left {
+    display: flex;
+}
+
+.footer-logo-link {
+    margin-right: 125px;
+    margin-bottom: 25px;
+}
+
+address {
+    font-style: normal;
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 600;
+    opacity: 0.6;
+}
+
+.socials {
+    display: flex;
+    justify-content: end;
+    margin-bottom: 51px;
+    gap: 16px;
+}
+
+.copyr {
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 600;
+    opacity: 0.6;
+}
+
+/* ABOUT SAHIFASI */
+.directors {
+    background-color: #004047;
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+.directors-title {
+    font-size: 48px;
+    line-height: 1;
+    text-align: center;
+    margin-bottom: 64px;
+}
+
+.directors-list {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 30px;
+    row-gap: 76px;
+    list-style: none;
+}
+
+.director {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #012F34;
+    padding: 32px 24px 56px;
+}
+
+.director-img {
+    border-radius: 50%;
+    margin-bottom: 16px;
+}
+
+.director-title {
+    font-size: 18px;
+    line-height: 28px;
+    color: #79C8C7;
+}
+
+.director-job {
+    font-size: 15px;
+    line-height: 25px;
+    font-style: italic;
+}
+
+.director-info-btn {
+    position: absolute;
+    bottom: -28px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background-color: #F67E7E;
+    border: none;
+}
+
+/* CONTACT SAHIFASI */
+.contact {
+    padding-top: 51px;
+    padding-bottom: 116px;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.contact-title {
+    font-size: 64px;
+    line-height: 100px;
+    margin-bottom: 16px;
+}
+
+.contact-subtitle {
+    font-size: 32px;
+    line-height: 48px;
+    margin-bottom: 32px;
+    color: #F67E7E;
+}
+
+.contact-list {
+    align-items: center;
+}
+
+.contact-list-text {
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: bold;
+}
+
+.contact-right {
+    width: 100%;
+}
+
+.contact-right>input,
+textarea {
+    width: 100%;
+    padding-left: 14px;
+    margin-bottom: 24px;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+    font-size: 15px;
+    line-height: 25px;
+    font-weight: 600;
+}
+
+/* Clients Section */
+.clients {
+    background-color: #012F34; /* Myteam loyihasining to'q yashil foni */
+    padding-top: 140px;
+    padding-bottom: 140px;
+}
+
+.clients-container {
+    text-align: center;
+}
+
+.clients-title {
+    font-size: 48px;
+    line-height: 48px;
+    font-weight: bold;
+    margin-bottom: 64px;
+    color: white;
+}
+
+.clients-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.client-item img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    transition: opacity 0.3s ease;
+}
+
+
+
+.contact-right>input {
+    padding-bottom: 17px;
+}
+
+textarea {
+    width: 100%;
+    height: 84px;
+    resize: none;
+}
+
+.contact-right>input::placeholder,
+textarea::placeholder {
+    color: white;
+    opacity: 0.6;
+}
+
+.submit-btn {
+    padding: 10px 32px;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 600;
+    border-radius: 24px;
+    border: none;
+    color: #012F34;
+}
+
+.social > svg {
+    transition: all 0.5s ease;
+}
+
+.social > svg:hover {
+    color: #F67E7E;
+}
+
+/* ==========================================================================
+   TO'LIQ RESPONSIVE STYLES (PLANSHET VA MOBIL TELEFONLAR UCHUN)
+   ========================================================================== */
+
+/* 1. Planshetlar uchun (Ekran o'lchami 960px dan kichik bo'lganda) */
+@media screen and (max-width: 960px) {
+    .container {
+        padding-left: 40px;
+        padding-right: 40px;
+    }
+
+    /* Header */
+    .header {
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    /* Hero Bosh sahifa */
+    .hero {
+        padding-top: 40px;
+        padding-bottom: 120px;
+    }
+    .hero-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .hero-title {
+        font-size: 64px;
+        line-height: 64px;
+        margin-right: 0;
+        margin-bottom: 24px;
+    }
+    .hero-content {
+        max-width: 457px;
+    }
+    .hr-blue {
+        margin: 0 auto 24px auto;
+    }
+
+    /* Build qismi */
+    .build {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+    .build-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .build-title {
+        max-width: 100%;
+        margin-bottom: 64px;
+        text-align: center;
+    }
+    .build-list {
+        max-width: 100%;
+    }
+    .build-list-item {
+        flex-direction: column;
+        align-items: center;
+    }
+    .build-list-item-img {
+        margin-right: 0;
+        margin-bottom: 16px;
+    }
+
+    /* Stories (Mijozlar fikri) */
+    .stories {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+    .stories-title {
+        font-size: 32px;
+        margin-bottom: 64px;
+    }
+    .stories-list {
+        grid-template-columns: 1fr;
+        gap: 48px;
+    }
+
+    /* CTA qismi */
+    .cta-container {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+    }
+    .cta-title {
+        font-size: 32px;
+    }
+
+    /* Footer */
+    .footer-container {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 32px;
+    }
+    .footer-left {
+        flex-direction: column;
+        align-items: center;
+        gap: 24px;
+    }
+    .footer-left > div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .footer-logo-link {
+        margin-right: 0;
+        margin-bottom: 24px;
+    }
+    .socials {
+        justify-content: center;
+        margin-bottom: 16px;
+    }
+
+    /* ABOUT sahifasi (Directors) */
+    .directors {
+        padding-top: 100px;
+        padding-bottom: 100px;
+    }
+    .directors-title {
+        font-size: 32px;
+        margin-bottom: 48px;
+    }
+    .directors-list {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 20px;
+        row-gap: 64px;
+    }
+
+    /* CONTACT sahifasi */
+    .contact {
+        padding-top: 40px;
+        padding-bottom: 80px;
+    }
+    .contact-container {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 48px;
+    }
+    .contact-title {
+        font-size: 48px;
+        line-height: 48px;
+    }
+    .contact-subtitle {
+        font-size: 24px;
+        line-height: 32px;
+    }
+}
+
+/* 2. Telefonlar uchun (Ekran o'lchami 600px dan kichik bo'lganda) */
+@media screen and (max-width: 600px) {
+    .container {
+        padding-left: 24px;
+        padding-right: 24px;
+    }
+
+    /* Header (Navigatsiya menyusi) */
+    .header-container {
+        flex-direction: column;
+        gap: 24px;
+        text-align: center;
+    }
+    .header-left {
+        flex-direction: column;
+        gap: 24px;
+    }
+    .header-logo-link {
+        margin-right: 0;
+    }
+    .header-nav {
+        gap: 24px;
+    }
+
+    /* Hero */
+    .hero-title {
+        font-size: 40px;
+        line-height: 40px;
+    }
+    .hero-text {
+        font-size: 15px;
+        line-height: 25px;
+    }
+
+    /* Build */
+    .build-title {
+        font-size: 32px;
+        line-height: 32px;
+    }
+
+    /* ABOUT sahifasi (Directors) */
+    .directors-list {
+        grid-template-columns: 1fr;
+        row-gap: 56px;
+    }
+
+    /* CONTACT sahifasi */
+    .contact-title {
+        font-size: 36px;
+        line-height: 36px;
+    }
+    .contact-subtitle {
+        font-size: 20px;
+        line-height: 28px;
+    }
+}
